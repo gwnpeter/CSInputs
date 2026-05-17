@@ -3,16 +3,16 @@ This library allows you to send and read mouse / keyboard inputs even when app w
 
 
 `WinForms / Console Application`
-**.NET Framework 3.5+**<br/><br/>
+**.NET Framework 4.8+ netcore 8.0+**<br/><br/>
 
 # Installation
 You can install this package from **Nuget Package Manager**.
 ```console
-Install-Package CSInputs
+Install-Package CSInputs.Core
 ```
 **OR**
 ```console
-dotnet add package CSInputs
+dotnet add package CSInputs.Core
 ```
 <br/>
 
